@@ -3,6 +3,7 @@ import { defineMeta } from "blume";
 export default defineMeta({
   title: "December 2026",
   pages: [
+    "31-issue-28",
     "30-issue-27",
     "29-issue-26",
     "28-issue-25",
